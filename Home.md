@@ -8,6 +8,7 @@ Topics:
 The never-ending URL discussion, is there anything further we can constructively do?  
 Any feedback / outreach plans for EW report card?  
 Technical topic for next call  
+Finalizing and sending EME feedback
 
 Chair: Dan
 
