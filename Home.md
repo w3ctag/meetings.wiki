@@ -4,7 +4,7 @@ Scheduling and topics for upcoming calls
 **9 October - 13:00 US Eastern (GMT-4)**
 
 Topics:  
-Minutes & actions review from f2f  
+[Minutes](http://github.com/w3ctag/meetings/tree/gh-pages/2014/sept29-oct1) & actions review from f2f  
 The never-ending URL discussion, is there anything further we can constructively do?  
 Technical topic for next call  
 
