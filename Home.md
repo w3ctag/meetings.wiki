@@ -6,6 +6,7 @@ Scheduling and topics for upcoming calls
 Topics:  
 [Minutes](http://github.com/w3ctag/meetings/tree/gh-pages/2014/sept29-oct1) & actions review from f2f  
 The never-ending URL discussion, is there anything further we can constructively do?  
+Any feedback / outreach plans for EW report card?  
 Technical topic for next call  
 
 Chair: Dan
