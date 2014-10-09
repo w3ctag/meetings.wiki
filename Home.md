@@ -3,7 +3,9 @@ Scheduling and topics for upcoming calls
 
 **9 October - 13:00 US Eastern (GMT-4)**
 
-Topic TBD
+Topics:
+Minutes & actions review from f2f  
+The never-ending URL discussion, is there anything further we can constructively do?  
 
 Chair: Dan
 
