@@ -14,6 +14,8 @@ Chair: Dan
 
 Scribe: ?
 
+Regrets: Jeni
+
 --
 **16 October - 18:00 US Eastern (GMT-4)**
 
