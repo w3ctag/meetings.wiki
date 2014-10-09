@@ -19,7 +19,9 @@ Regrets: Jeni
 --
 **16 October - 18:00 US Eastern (GMT-4)**
 
-Topic TBD
+Topic
+
+- [Web crypto and extension specs](https://www.w3.org/Bugs/Public/show_bug.cgi?id=25618)
 
 Chair: Peter
 
