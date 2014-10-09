@@ -16,6 +16,8 @@ Scribe: ?
 
 Regrets: Jeni
 
+[Raw minutes](http://www.w3.org/2014/10/09-tagmem-minutes.html)
+
 --
 **16 October - 18:00 US Eastern (GMT-4)**
 
