@@ -6,6 +6,7 @@ Scheduling and topics for upcoming calls
 Topics:
 Minutes & actions review from f2f  
 The never-ending URL discussion, is there anything further we can constructively do?  
+Technical topic for next call
 
 Chair: Dan
 
