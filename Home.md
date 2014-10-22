@@ -32,7 +32,7 @@ Scribe: ?
 --
 **23 October - 03:00 US Eastern (GMT-4)**
 
-Topic TBD
+Topic: TPAC planning; EME Progress Update; Capability URLs & Packaging Updates
 
 Chair: Dan
 
