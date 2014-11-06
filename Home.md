@@ -46,3 +46,21 @@ Topic: TPAC wrapup; Summary of Private Mode Discussions; URL Update
 Chair: Peter
 
 Scribe: ?
+
+--
+**13 November - 03:00 US Eastern (GMT-4)**
+
+Topic: ?
+
+Chair: Dan
+
+Scribe: ?
+
+--
+**20 November - 13:00 US Eastern (GMT-4)**
+
+Topic: ?
+
+Chair: Peter
+
+Scribe: ?
