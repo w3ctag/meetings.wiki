@@ -37,3 +37,12 @@ Topic: TPAC planning; EME Progress Update; Capability URLs & Packaging Updates
 Chair: Dan
 
 Scribe: ?
+
+--
+**06 November - 18:00 US Eastern (GMT-4)**
+
+Topic: TPAC wrapup; Summary of Private Mode Discussions; URL Update
+
+Chair: Peter
+
+Scribe: ?
