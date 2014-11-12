@@ -48,9 +48,15 @@ Chair: Peter
 Scribe: ?
 
 --
-**13 November - 03:00 US Eastern (GMT-4)**
+**13 November - 04:00 US Eastern (GMT-4)**
 
-Topic: ?
+Topics: 
+Election status (notations)
+Capability URLs publication
+April Plans (Summit & F2F)
+Start NYC Agenda planning
+	https://github.com/w3ctag/meetings/blob/gh-pages/2015/jan6-8/agenda.md
+AOB
 
 Chair: Dan
 
