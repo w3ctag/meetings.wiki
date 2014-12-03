@@ -72,3 +72,13 @@ AOB
 Chair: Peter
 
 Scribe: ?
+
+--
+**3 December - 04:00 US Eastern (GMT-5)**
+
+Topics: Election  
+AOB
+
+Chair: Dan
+
+Scribe: ?
