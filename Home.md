@@ -74,9 +74,13 @@ Chair: Peter
 Scribe: ?
 
 --
-**3 December - 04:00 US Eastern (GMT-5)**
+**9 December - 13:00 US Eastern (GMT-5)**
 
-Topics: Election  
+Topics: 
+Jan F2f [Agenda https://github.com/w3ctag/meetings/blob/gh-pages/2015/jan6-8/agenda.md] Planning
+[Election http://www.w3.org/2014/12/01-tag-nominations]
+[HTTPS draft https://w3ctag.github.io/web-https/]
+URL
 AOB
 
 Chair: Dan
