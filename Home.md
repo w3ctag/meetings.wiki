@@ -77,15 +77,10 @@ Scribe: ?
 **9 December - 13:00 US Eastern (GMT-5)**
 
 Topics: 
-
-Jan F2f [Agenda](https://github.com/w3ctag/meetings/blob/gh-pages/2015/jan6-8/agenda.md) Planning
-
-[Election](http://www.w3.org/2014/12/01-tag-nominations)
-
-[HTTPS draft](https://w3ctag.github.io/web-https/)
-
-URL status
-
+Jan F2f [Agenda](https://github.com/w3ctag/meetings/blob/gh-pages/2015/jan6-8/agenda.md) Planning 
+[Election](http://www.w3.org/2014/12/01-tag-nominations) 
+[HTTPS draft](https://w3ctag.github.io/web-https/) 
+URL status 
 AOB
 
 Chair: Dan
