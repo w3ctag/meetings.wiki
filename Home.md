@@ -85,4 +85,6 @@ AOB
 
 Chair: Dan
 
-Scribe: ?
+Scribe: Dan
+
+[Raw Minutes](http://www.w3.org/2014/12/11-tagmem-minutes.html)
