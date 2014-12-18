@@ -88,3 +88,16 @@ Chair: Dan
 Scribe: Dan
 
 [Raw Minutes](http://www.w3.org/2014/12/11-tagmem-minutes.html)
+
+--
+**18 December - 18:00 US Eastern (GMT-4)**
+
+Topics:
+ * Jan F2f [Agenda](https://github.com/w3ctag/meetings/blob/gh-pages/2015/jan6-8/agenda.md) Planning  
+ * [HTTPS draft](https://w3ctag.github.io/web-https/)  
+
+Chair: Peter
+
+Scribe: ?
+
+--
