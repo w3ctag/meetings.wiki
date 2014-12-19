@@ -98,6 +98,7 @@ Topics:
 
 Chair: Peter
 
-Scribe: ?
+Scribe: Dan
 
+[Raw Minutes](http://www.w3.org/2014/12/18-tagmem-minutes.html)
 --
